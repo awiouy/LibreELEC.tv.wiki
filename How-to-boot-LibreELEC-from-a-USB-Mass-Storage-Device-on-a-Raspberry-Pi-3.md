@@ -36,6 +36,6 @@ boot=UUID=... disk=UUID=... quiet
 ```
 Once you have prepared your USB mass storage device, remove it from your computer and insert it into your Raspberry Pi 3.
 ### Boot your Raspberry Pi 3 from the USB mass storage device
-Attach the USB mass storage device to your Raspberry Pi 3 and power it up. After between five and ten seconds the Raspberry Pi 3 should begin booting, and display the rainbow splash screen on an attached screen.
+Remove the SD card, attach the USB mass storage device to your Raspberry Pi 3 and power it up. After between five and ten seconds the Raspberry Pi 3 should begin booting, and display the rainbow splash screen on an attached screen.
 ### Remarks
 As already mentioned, this feature will not work with all USB mass storage devices. Moreover, in configurations where other USB devices are connected (DVB tuners, card readers, etc.), LibreELEC may not boot, halt or reboot.
