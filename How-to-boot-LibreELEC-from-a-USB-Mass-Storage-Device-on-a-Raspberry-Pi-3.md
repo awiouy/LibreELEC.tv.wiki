@@ -1,7 +1,9 @@
 ## How to boot LibreELEC from a USB Mass Storage Device on a Raspberry Pi 3
 This tutorial, greatly inspired by [this one](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bootmodes/msd.md), explains how to boot LibreELEC on your Raspberry Pi 3 from a USB mass storage device such as a flash drive or USB hard disk. Be warned that this feature is experimental and does not work with all USB mass storage devices.
 ### Program USB Boot Mode
-Before a Raspberry Pi 3 will boot from a mass storage device, it needs to be booted from an SD card with a config option to enable USB boot mode. This will set a bit in the OTP (One Time Programmable) memory in the Raspberry Pi SoC that will enable booting from a USB mass storage device. Once this bit has been set, the SD card is no longer required. Note that any change you make to the OTP is permanent and cannot be undone.
+This step is not required for Raspberry Pi 3 Model B+, for which USB boot mode is enabled by default.
+
+Before a Raspberry Pi 3 will boot from a mass storage device, it needs to be booted from an SD card with a config option to enable USB boot mode. This will set a bit in the OTP (One Time Programmable) memory in the Raspberry Pi SoC that will enable booting from a USB mass storage device. Once this bit has been set, the Rasbperry Pi 3 will be able to boot from either the SD card or from a USB mass storage device. Note that any change you make to the OTP is permanent and cannot be undone.
 
 You can use any SD card running LibreELEC to program the OTP bit. If you don't have such an SD card then you can install LibreELEC in the normal way - see [Installation of LibreELEC](https://wiki.libreelec.tv/libreelec_usb-sd_creator).
 
